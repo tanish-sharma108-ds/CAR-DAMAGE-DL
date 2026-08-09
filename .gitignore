@@ -219,7 +219,7 @@ __marimo__/
 
 # Datasets and model weights
 dataset/
-*.pth
+
 *.pt
 *.zip
 *.tar.gz
