@@ -217,8 +217,10 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Datasets and large files
+# Datasets and model weights
 dataset/
+*.pth
+*.pt
 *.zip
 *.tar.gz
 
